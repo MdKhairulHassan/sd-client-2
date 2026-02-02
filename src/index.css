@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+@plugin "daisyui" {
+  themes: light --default;
+}
+@plugin "daisyui/theme" {
+  name: 'light';
+  default: true;
+  /* --color-primary: #632ee3; */
+  --color-secondary: teal;
+}
+
+.btn-primary {
+  @apply bg-linear-to-r from-[#632EE3] to-[#9F62F2] text-white border-none;
+}
+.btn-primary:hover {
+  @apply opacity-90;
+}
+.text-primary {
+  @apply bg-linear-to-r inline-block text-transparent bg-clip-text from-[#632EE3] to-[#9F62F2];
+}
